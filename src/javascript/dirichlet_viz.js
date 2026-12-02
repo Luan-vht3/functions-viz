@@ -109,7 +109,7 @@ function runPlot(m, maxL) {
         //legend: { x: 0.98, y: 0.98, xanchor: "right", yanchor: "top", bgcolor: 'rgba(30, 30, 30, 0.5)' },
         shapes: [{ type: 'line', x0: 0, x1: maxL, y0: y0, y1: y0, line: {color: 'white', width: 1, dash: 'dash'} }],
         hovermode: 'closest',
-        dragmode: 'pan'
+        dragmode: 'pan',
     };
 
     const config = {

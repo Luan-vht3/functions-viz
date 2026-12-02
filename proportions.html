@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Functions Viz | Proportions Plot</title>
+    <script src="https://cdn.plot.ly/plotly-2.30.0.min.js"></script>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Navigation Bar -->
+    <div id="nav-placeholder"></div>
+    <script>
+    async function loadNavbar() {
+        const resp = await fetch('navbar.html');
+        const html = await resp.text();
+        document.getElementById('nav-placeholder').innerHTML = html;
+    }
+    loadNavbar();
+    </script>
+    
+    <!-- Plot area -->
+    <div id="plot"></div>
+
+    <script src="src/javascript/proportions.js"></script>
+</body>
+</html>
